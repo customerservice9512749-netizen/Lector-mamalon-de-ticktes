@@ -1,0 +1,19 @@
+# Archivos de entorno y secretos
+.env
+*.json
+
+# Entornos virtuales de Python
+.venv/
+env/
+venv/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos temporales y de respaldos
+*.bak
+*.tmp

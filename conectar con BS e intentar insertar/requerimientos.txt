@@ -1,0 +1,9 @@
+flask
+twilio
+requests
+gspread
+oauth2client
+opencv-python-headless
+pytesseract
+gunicorn
+ 
